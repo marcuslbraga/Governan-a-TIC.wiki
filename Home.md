@@ -1,1 +1,1 @@
-Welcome to the Governan\c{c}a-TIC wiki!
+Welcome to the Governança de TIC wiki!
